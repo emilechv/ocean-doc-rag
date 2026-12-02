@@ -57,7 +57,7 @@ python src\evaluate.py
 |---|---|---|---|
 | chunks 2000/200, top-5 | _to measure_ | | |
 
-## Known limitations
+## To improve
 
 - Two-column layouts, equations and tables are poorly extracted by `pypdf`.
 - Questions that need to combine several papers are only partly handled by a single top-5 search.
