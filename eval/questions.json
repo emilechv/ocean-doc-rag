@@ -1,0 +1,4 @@
+[
+ {"question": "REPLACE: a question whose answer you know", "source": "exact_file_name.pdf", "page": 3},
+ {"question": "REPLACE: another question (page is optional)", "source": "other_paper.pdf"}
+]

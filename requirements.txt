@@ -1,0 +1,4 @@
+mistralai
+numpy
+pypdf
+python-dotenv

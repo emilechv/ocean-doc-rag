@@ -1,0 +1,302 @@
+[
+ {
+  "question": "What is the spatial resolution and grid type used by the AIFS model for its atmospheric and marine forecasts?",
+  "source": "2604.25559v1.pdf",
+  "page": 4,
+  "chunk_id": "2604.25559v1-p4-0"
+ },
+ {
+  "question": "What specific marine processes did the MS-SSTNet model accurately capture during its 10-day SST forecast in the South China Sea from October 18–27, 2022?",
+  "source": "remotesensing-18-02803.pdf",
+  "page": 25,
+  "chunk_id": "remotesensing-18-02803-p25-0"
+ },
+ {
+  "question": "How does the energy spectrum of geopotential at 500 hPa change with forecast lead time for the AIFS-CRPS model compared to AIFS trained with MSE loss?",
+  "source": "Article ECMWF AIFS mais loss améliorée.pdf",
+  "page": 8,
+  "chunk_id": "Article ECMWF AIFS mais loss améliorée-p8-1"
+ },
+ {
+  "question": "What is the mathematical representation of the First Law of Thermodynamics as applied to ocean heat balance?",
+  "source": "remotesensing-17-00752.pdf",
+  "page": 4,
+  "chunk_id": "remotesensing-17-00752-p4-2"
+ },
+ {
+  "question": "What is the relative contribution of mesoscale process forecast errors to total sea surface temperature (SST) forecast errors across different models?",
+  "source": "remotesensing-17-01507.pdf",
+  "page": 9,
+  "chunk_id": "remotesensing-17-01507-p9-1"
+ },
+ {
+  "question": "What is the forecast skill of the ECMWF seasonal prediction system for sea surface temperature (SST) in different ocean basins?",
+  "source": "s00382-010-0947-3.pdf",
+  "page": 1,
+  "chunk_id": "s00382-010-0947-3-p1-1"
+ },
+ {
+  "question": "What preprocessing steps are applied to the sea surface temperature (SST) time series before feeding it into the stacked deep neural network for ocean forecasting?",
+  "source": "Sea_Surface_Temperature_Forecasting_With_Ensemble_of_Stacked_Deep_Neural_Networks.pdf",
+  "page": 2,
+  "chunk_id": "Sea_Surface_Temperature_Forecasting_With_Ensemble_of_Stacked_Deep_Neural_Networks-p2-2"
+ },
+ {
+  "question": "What is the subseasonal forecast skill comparison between AIFS-CRPS and IFS in terms of fair continuous ranked probability skill score (fCRPSS) over the period 2018-2022?",
+  "source": "Article ECMWF AIFS mais loss améliorée.pdf",
+  "page": 12,
+  "chunk_id": "Article ECMWF AIFS mais loss améliorée-p12-0"
+ },
+ {
+  "question": "How does an LSTM network address the vanishing gradient problem in sequential forecasting tasks?",
+  "source": "s12040-024-02483-0.pdf",
+  "page": 6,
+  "chunk_id": "s12040-024-02483-0-p6-0"
+ },
+ {
+  "question": "How does including explicit surface ocean and sea ice representations in a joint ocean-atmosphere model affect atmospheric forecast accuracy compared to a baseline system?",
+  "source": "2604.25559v1.pdf",
+  "page": 11,
+  "chunk_id": "2604.25559v1-p11-2"
+ },
+ {
+  "question": "What resolution improvements are planned for the UNet-LSTM model to enhance regional SST predictions?",
+  "source": "fclim-04-932932.pdf",
+  "page": 15,
+  "chunk_id": "fclim-04-932932-p15-1"
+ },
+ {
+  "question": "What is the primary source of skill loss in West African rainfall forecasts during the June–August season according to tropical Atlantic SST anomaly errors?",
+  "source": "s00382-002-0251-y.pdf",
+  "page": 11,
+  "chunk_id": "s00382-002-0251-y-p11-2"
+ },
+ {
+  "question": "What is the average testing time (with standard deviation) for single SVR and single LSTM models on datasets S1, S2, and S3 for one-day-ahead forecasting?",
+  "source": "s41598-021-04238-z.pdf",
+  "page": 13,
+  "chunk_id": "s41598-021-04238-z-p13-1"
+ },
+ {
+  "question": "How does the inclusion of data from 2007–2018 in the training dataset affect the RMSE of U-Transformer, ConvLSTM, and ResNet models when forecasting ocean conditions in 2020–2022 compared to excluding other periods?",
+  "source": "remotesensing-17-01507.pdf",
+  "page": 16,
+  "chunk_id": "remotesensing-17-01507-p16-0"
+ },
+ {
+  "question": "What specific model improvements in CFSv2 contributed to reducing its cold bias in ocean–atmosphere simulations?",
+  "source": "s00382-015-2478-4.pdf",
+  "page": 16,
+  "chunk_id": "s00382-015-2478-4-p16-2"
+ },
+ {
+  "question": "What is the percentage reduction in SST forecast RMSE achieved by the U-Transformer model compared to ConvLSTM and ResNet in the Kuroshio Extension, Gulf Stream, and Oyashio regions?",
+  "source": "remotesensing-17-01507.pdf",
+  "page": 12,
+  "chunk_id": "remotesensing-17-01507-p12-0"
+ },
+ {
+  "question": "What is the seasonal difference in mixed layer depth (MLD) between spring and summer in the tropical Indian Ocean according to CFSv2?",
+  "source": "s00382-015-2478-4.pdf",
+  "page": 3,
+  "chunk_id": "s00382-015-2478-4-p3-2"
+ },
+ {
+  "question": "What spatial feature extraction method does the model use for sea surface temperature data, and why is Conv2D preferred over Conv3D in this case?",
+  "source": "remotesensing-17-00752.pdf",
+  "page": 7,
+  "chunk_id": "remotesensing-17-00752-p7-0"
+ },
+ {
+  "question": "How does the attention-based model compare to traditional methods like VAE, Conv3D, LSTM, ConvLSTM, and Transformer Network in terms of predictive accuracy for oceanographic forecasting across different regions and time scales?",
+  "source": "remotesensing-17-00752.pdf",
+  "page": 18,
+  "chunk_id": "remotesensing-17-00752-p18-1"
+ },
+ {
+  "question": "What is the typical lead time for seasonal climate forecasting based on sea-surface temperature anomalies in tropical regions?",
+  "source": "s00382-002-0251-y.pdf",
+  "page": 1,
+  "chunk_id": "s00382-002-0251-y-p1-1"
+ },
+ {
+  "question": "How did the forecast ensembles using dynamically predicted sea surface temperatures (SSTs) compare in performance to those using observed SSTs for 3-month-mean 700-hPa height forecasts in the PNA region during major ENSO episodes?",
+  "source": "bams-1520-0477_1996_077_0507_sfssap_2_0_co_2.pdf",
+  "page": 9,
+  "chunk_id": "bams-1520-0477_1996_077_0507_sfssap_2_0_co_2-p9-0"
+ },
+ {
+  "question": "What is the maximum forecast lead time at which the model's predicted sea surface temperature (SST) anomalies show significant correlation with ERA5 reanalysis data?",
+  "source": "fclim-04-932932.pdf",
+  "page": 11,
+  "chunk_id": "fclim-04-932932-p11-0"
+ },
+ {
+  "question": "What is the spatial and temporal resolution of the sea surface temperature (SST) data used to predict the All India Rainfall (AIR) anomaly, and how was the dataset partitioned for model development and evaluation?",
+  "source": "Geophysical Research Letters - 2008 - Sahai - A SST based large multi‐model ensemble forecasting system for Indian summer.pdf",
+  "page": 2,
+  "chunk_id": "Geophysical Research Letters - 2008 - Sahai - A SST based large multi‐model ensemble forecasting system for Indian summer-p2-1"
+ },
+ {
+  "question": "What is the relative computational cost of training hybrid models (NoLiC and perturbative) compared to single models?",
+  "source": "s41598-021-04238-z.pdf",
+  "page": 11,
+  "chunk_id": "s41598-021-04238-z-p11-0"
+ },
+ {
+  "question": "What datasets implicitly include marine forcing information that could compensate for the lack of explicit ocean coupling in atmosphere-only ML forecasting models?",
+  "source": "2604.25559v1.pdf",
+  "page": 2,
+  "chunk_id": "2604.25559v1-p2-0"
+ },
+ {
+  "question": "What dataset is used to ensure a consistent representation of atmospheric, oceanic, and wave conditions in training a joint Earth system model?",
+  "source": "2604.25559v1.pdf",
+  "page": 2,
+  "chunk_id": "2604.25559v1-p2-1"
+ },
+ {
+  "question": "How does the skill of the Linear Inverse Model (LIM) compare to the North-American Multi Model Ensemble (NMME) in forecasting sea surface temperature anomalies in the Niño 3.4 region and the California Current System?",
+  "source": "s00382-018-4323-z.pdf",
+  "page": 15,
+  "chunk_id": "s00382-018-4323-z-p15-1"
+ },
+ {
+  "question": "How much does removing the LSTM module increase the RMSE for 3-day SST prediction compared to the full model?",
+  "source": "remotesensing-17-00752.pdf",
+  "page": 11,
+  "chunk_id": "remotesensing-17-00752-p11-0"
+ },
+ {
+  "question": "How does the skill of the S3 forecast system for NINO3 sea surface temperature (SST) change when comparing two different time periods, and what does this suggest about the impact of observing systems like TAO moorings and altimetry?",
+  "source": "s00382-010-0947-3.pdf",
+  "page": 11,
+  "chunk_id": "s00382-010-0947-3-p11-0"
+ },
+ {
+  "question": "What noble gases are used to reconstruct past climate variables from groundwater samples?",
+  "source": "science.282.5389.728.pdf",
+  "page": 4,
+  "chunk_id": "science.282.5389.728-p4-4"
+ },
+ {
+  "question": "How does using persisted sea surface temperature anomalies (SSTA) affect precipitation prediction skill in mid-latitude regions like Western Europe and North America?",
+  "source": "s00382-002-0251-y.pdf",
+  "page": 4,
+  "chunk_id": "s00382-002-0251-y-p4-0"
+ },
+ {
+  "question": "How much do RMSE and ACC values for sea surface temperature forecasts degrade in eddy-active regions like the Kuroshio Extension, Gulf Stream, and Antarctic Circumpolar Current compared to global averages at 1-day and 10-day lead times?",
+  "source": "remotesensing-17-01507.pdf",
+  "page": 13,
+  "chunk_id": "remotesensing-17-01507-p13-2"
+ },
+ {
+  "question": "What reanalysis dataset provides monthly global atmospheric and oceanic variables at 0.25° resolution from 1950 to present?",
+  "source": "fclim-04-932932.pdf",
+  "page": 2,
+  "chunk_id": "fclim-04-932932-p2-3"
+ },
+ {
+  "question": "What is the correlation coefficient and RMS difference between observed and 6-month lead forecasted 500-millibar geopotential height anomalies for January-February-March 1998?",
+  "source": "science.282.5389.728.pdf",
+  "page": 3,
+  "chunk_id": "science.282.5389.728-p3-2"
+ },
+ {
+  "question": "How does including tropical data in the Linear Inverse Model affect the forecast skill for North Pacific sea surface temperature anomalies over a 12-month period?",
+  "source": "s00382-018-4323-z.pdf",
+  "page": 7,
+  "chunk_id": "s00382-018-4323-z-p7-1"
+ },
+ {
+  "question": "What is the correlation skill of sea level anomalies in the tropical Pacific at a 3-month lead time when using the Markov model?",
+  "source": "Geophysical Research Letters - 2000 - Xue - Forecasts of tropical Pacific SST and sea level using a Markov model.pdf",
+  "page": 1,
+  "chunk_id": "Geophysical Research Letters - 2000 - Xue - Forecasts of tropical Pacific SST and sea level using a Markov model-p1-2"
+ },
+ {
+  "question": "How does the representation of heat flux and horizontal advection in CFSv1 and CFSv2 models affect the mixed layer temperature tendency in the southern tropical Indian Ocean compared to observations?",
+  "source": "s00382-015-2478-4.pdf",
+  "page": 13,
+  "chunk_id": "s00382-015-2478-4-p13-0"
+ },
+ {
+  "question": "What is the typical forecast skill horizon for predicting ENSO and IOD events using coupled ocean-atmosphere models?",
+  "source": "fclim-04-932932.pdf",
+  "page": 2,
+  "chunk_id": "fclim-04-932932-p2-0"
+ },
+ {
+  "question": "What is the global average RMSE for SST forecasts at a 10-day lead time for the U-Transformer, ConvLSTM, and ResNet models?",
+  "source": "remotesensing-17-01507.pdf",
+  "page": 9,
+  "chunk_id": "remotesensing-17-01507-p9-0"
+ },
+ {
+  "question": "What observational datasets and reference periods are used to define anomalies for verifying 700-hPa geopotential heights and 200-hPa geopotential heights in the model simulations?",
+  "source": "bams-1520-0477_1996_077_0507_sfssap_2_0_co_2.pdf",
+  "page": 4,
+  "chunk_id": "bams-1520-0477_1996_077_0507_sfssap_2_0_co_2-p4-0"
+ },
+ {
+  "question": "What is the lead time of the CNN deep learning model for predicting the Niño3.4 index?",
+  "source": "fclim-04-932932.pdf",
+  "page": 14,
+  "chunk_id": "fclim-04-932932-p14-0"
+ },
+ {
+  "question": "What is the forecast skill of the S3 model in predicting the amplitude and phase of ENSO events, including its performance in capturing El Niño and La Niña events from different initial conditions?",
+  "source": "s00382-010-0947-3.pdf",
+  "page": 8,
+  "chunk_id": "s00382-010-0947-3-p8-0"
+ },
+ {
+  "question": "How does the CFSv2 model's representation of mixed layer temperature (MLT) tendency and its heat flux (HF) and horizontal advection (Hadv) components compare to observations over the southeastern equatorial Indian Ocean (SEIO) throughout the year?",
+  "source": "s00382-015-2478-4.pdf",
+  "page": 13,
+  "chunk_id": "s00382-015-2478-4-p13-1"
+ },
+ {
+  "question": "What model architecture combines bidirectional LSTM layers with dropout and dense layers to improve sequential prediction accuracy in ocean or weather forecasting?",
+  "source": "remotesensing-17-00752.pdf",
+  "page": 8,
+  "chunk_id": "remotesensing-17-00752-p8-0"
+ },
+ {
+  "question": "How does the representation of heat flux forcing in CFSv1 and CFSv2 models affect the rate of change of mixed layer temperature in the western equatorial Indian Ocean compared to observations?",
+  "source": "s00382-015-2478-4.pdf",
+  "page": 14,
+  "chunk_id": "s00382-015-2478-4-p14-0"
+ },
+ {
+  "question": "How much larger are sea surface temperature forecast errors in eddy-active ocean regions compared to global averages at 1-day and 10-day lead times?",
+  "source": "remotesensing-17-01507.pdf",
+  "page": 13,
+  "chunk_id": "remotesensing-17-01507-p13-1"
+ },
+ {
+  "question": "How does the assimilation of surface temperature observations affect the forecast error growth in the MEPS model compared to the DDM approach?",
+  "source": "2409.02891v1.pdf",
+  "page": 6,
+  "chunk_id": "2409.02891v1-p6-2"
+ },
+ {
+  "question": "What standardization method is used to compare model forecast errors across regions with different SST variances, and how is temporal correlation calculated for these forecasts?",
+  "source": "1520-0477_1999_080_0217_psosad_2_0_co_2.pdf",
+  "page": 4,
+  "chunk_id": "1520-0477_1999_080_0217_psosad_2_0_co_2-p4-0"
+ },
+ {
+  "question": "What ocean circulation models does INCOIS use to generate ocean state forecasts for the Bay of Bengal and Arabian Sea, and what role does SST play in their outputs?",
+  "source": "s12040-024-02483-0.pdf",
+  "page": 2,
+  "chunk_id": "s12040-024-02483-0-p2-0"
+ },
+ {
+  "question": "What are the spatial resolution ranges and limitations of infrared satellite-derived sea surface temperature (SST) data compared to microwave radiometers?",
+  "source": "s12040-024-02483-0.pdf",
+  "page": 2,
+  "chunk_id": "s12040-024-02483-0-p2-1"
+ }
+]
